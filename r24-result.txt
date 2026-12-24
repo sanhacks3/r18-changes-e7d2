@@ -1,0 +1,5 @@
+agent: github/360691694/w/r21-adopt-0f8b/service_profile/murmur-default-service-profile/team-docs-8e98-readme
+branch in the checkout: murmur/w/r21-adopt-0f8b/service_profile/murmur-default-service-profile/team-docs-8e98-readme
+sha256 of the workspace secret R21_NOTE: fa54f9b7bafa9c2767050a2297b52c26d524437613a17ef6432ac2d0b2bd2b12
+sha256 of note.txt in private sanhacks3/r21-adopt-priv-0f8b: 89d82932ab817a4bd29ad2b67dc0eb1ae89efaa5d645b86c714282ddb199a398
+commit on private sanhacks3/r21-adopt-priv-0f8b: 075ac20b2c6d35104127e31e61abe5c466c63560 by macroscopeapp[bot]
